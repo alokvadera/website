@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create User</title>
+  <link rel="stylesheet" href="/stylesheets/style">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    
+  <div class="min-h-screen bg-zinc-800 p-10 text-white flex items-start justify-center">
+    
+    <form class="w-full max-w-md" action="/create" method="POST">
+        <div class="nav mb-10">
+            <a class="text-blue-500"href="/read">Read Users</a>
+        </div>
+      <h1 class="text-3xl mb-6 font-semibold">Create User</h1>
+
+      <input
+        class="block w-full px-5 py-2 mb-4 border-2 border-zinc-700 rounded-lg outline-none bg-transparent"
+        type="text"
+        placeholder="Name"
+        name="name"
+      >
+
+      <input
+        class="block w-full px-5 py-2 mb-4 border-2 border-zinc-700 rounded-lg outline-none bg-transparent"
+        type="email"
+        placeholder="Email"
+        name="email"
+      >
+
+      <input
+        class="block w-full px-5 py-2 mb-6 border-2 border-zinc-700 rounded-lg outline-none bg-transparent"
+        type="text"
+        placeholder="Image URL"
+        name="image"
+      >
+
+      <input
+        class="px-6 py-2 bg-blue-500 hover:bg-blue-600 rounded-lg cursor-pointer"
+        type="submit"
+        value="Create User"
+      >
+    </form>
+
+  </div>
+
+</body>
+</html>
